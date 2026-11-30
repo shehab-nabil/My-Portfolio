@@ -8,6 +8,7 @@ import 'package:my_portfolio/features/portfolio/presentation/sections/contact/co
 import 'package:my_portfolio/features/portfolio/presentation/widgets/page_container.dart';
 import 'package:my_portfolio/features/portfolio/presentation/widgets/pill_button.dart';
 import 'package:my_portfolio/features/portfolio/presentation/widgets/reveal.dart';
+import 'package:my_portfolio/features/portfolio/presentation/widgets/text_link.dart';
 
 class ContactSection extends StatelessWidget {
   const ContactSection({
@@ -102,7 +103,19 @@ class ContactSection extends StatelessWidget {
               runSpacing: 8,
               children: [
                 Text(content.copyright, style: AppText.mono(size: 12)),
-                Text(content.builtWith, style: AppText.mono(size: 12)),
+                Wrap(
+                  spacing: 16,
+                  runSpacing: 4,
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  children: [
+                    Text(content.builtWith, style: AppText.mono(size: 12)),
+                    TextLink(
+                      label: content.sourceCode.label,
+                      onTap: () => context.openLink(content.sourceCode.url),
+                      size: 13,
+                    ),
+                  ],
+                ),
               ],
             ),
           ],

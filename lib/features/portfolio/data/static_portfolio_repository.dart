@@ -79,8 +79,9 @@ class StaticPortfolioRepository implements PortfolioRepository {
       degree: PortfolioData.degree,
       university: PortfolioData.university,
       educationNotes: PortfolioData.educationNotes,
-      coursesTitle: PortfolioData.coursesTitle,
-      courses: PortfolioData.courses,
+      aiTitle: PortfolioData.aiTitle,
+      aiHeadline: PortfolioData.aiHeadline,
+      aiAreas: PortfolioData.aiAreas,
     ),
     contact: ContactContent(
       label: PortfolioData.contactLabel,
@@ -93,6 +94,7 @@ class StaticPortfolioRepository implements PortfolioRepository {
       downloadCvPdf: PortfolioData.downloadCvPdf,
       copyright: PortfolioData.copyright,
       builtWith: PortfolioData.builtWith,
+      sourceCode: PortfolioData.sourceCode,
     ),
     caseStudy: CaseStudy(
       project: PortfolioData.featured,

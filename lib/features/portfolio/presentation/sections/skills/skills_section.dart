@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:my_portfolio/core/constants/layout.dart';
 import 'package:my_portfolio/features/portfolio/domain/entities/portfolio.dart';
-import 'package:my_portfolio/features/portfolio/presentation/sections/skills/courses_card.dart';
+import 'package:my_portfolio/features/portfolio/presentation/sections/skills/ai_card.dart';
 import 'package:my_portfolio/features/portfolio/presentation/sections/skills/education_card.dart';
 import 'package:my_portfolio/features/portfolio/presentation/sections/skills/skill_card.dart';
 import 'package:my_portfolio/features/portfolio/presentation/widgets/responsive_grid.dart';
@@ -26,7 +26,7 @@ class SkillsSection extends StatelessWidget {
         ResponsiveGrid(
           minItemWidth: 320,
           maxColumns: 2,
-          children: [EducationCard(content), CoursesCard(content)],
+          children: [EducationCard(content), AiCard(content)],
         ),
       ],
     ),

@@ -171,8 +171,9 @@ class SkillsContent {
     required this.degree,
     required this.university,
     required this.educationNotes,
-    required this.coursesTitle,
-    required this.courses,
+    required this.aiTitle,
+    required this.aiHeadline,
+    required this.aiAreas,
   });
 
   final SectionHeading heading;
@@ -181,8 +182,9 @@ class SkillsContent {
   final String degree;
   final String university;
   final List<String> educationNotes;
-  final String coursesTitle;
-  final List<Fact> courses;
+  final String aiTitle;
+  final String aiHeadline;
+  final List<Fact> aiAreas;
 }
 
 class ContactContent {
@@ -197,6 +199,7 @@ class ContactContent {
     required this.downloadCvPdf,
     required this.copyright,
     required this.builtWith,
+    required this.sourceCode,
   });
 
   final String label;
@@ -209,6 +212,7 @@ class ContactContent {
   final String downloadCvPdf;
   final String copyright;
   final String builtWith;
+  final LinkItem sourceCode;
 }
 
 class CaseStudy {

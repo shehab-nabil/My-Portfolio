@@ -4,8 +4,8 @@ import 'package:my_portfolio/core/theme/app_text.dart';
 import 'package:my_portfolio/features/portfolio/domain/entities/portfolio.dart';
 import 'package:my_portfolio/features/portfolio/presentation/widgets/hover_card.dart';
 
-class CoursesCard extends StatelessWidget {
-  const CoursesCard(this.content, {super.key});
+class AiCard extends StatelessWidget {
+  const AiCard(this.content, {super.key});
 
   final SkillsContent content;
 
@@ -18,17 +18,28 @@ class CoursesCard extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
-          content.coursesTitle.toUpperCase(),
+          content.aiTitle.toUpperCase(),
           style: AppText.label(color: AppColors.onAccentSoft),
         ),
-        for (final item in content.courses) ...[
-          const SizedBox(height: 16),
+        const SizedBox(height: 14),
+        Text(
+          content.aiHeadline,
+          style: AppText.heading(19, color: AppColors.onAccentSoft),
+        ),
+        for (final area in content.aiAreas) ...[
+          const SizedBox(height: 12),
           Text(
-            item.label,
-            style: AppText.heading(19, color: AppColors.onAccentSoft),
+            area.label,
+            style: AppText.body(
+              weight: FontWeight.w600,
+              color: AppColors.onAccentSoft,
+            ),
           ),
-          const SizedBox(height: 4),
-          Text(item.value, style: AppText.body(color: AppColors.onAccentSoft)),
+          const SizedBox(height: 2),
+          Text(
+            area.value,
+            style: AppText.body(size: 15, color: AppColors.onAccentSoft),
+          ),
         ],
       ],
     ),

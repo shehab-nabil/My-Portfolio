@@ -54,7 +54,8 @@ abstract final class PortfolioData {
       'production-ready mobile applications. Strong background in Clean '
       'Architecture, BLoC, Firebase and CI/CD pipelines. Delivered multiple '
       'apps to Google Play and the App Store across HR, medical, e-commerce '
-      'and delivery domains.';
+      'and delivery domains. Expert in working with AI agents like Claude to '
+      'plan, implement and design.';
   static const seeApps = 'See my apps';
   static const getInTouch = 'Get in touch';
   static const stats = [
@@ -459,10 +460,19 @@ class ShehabNabil extends FlutterDeveloper {
     'Graduation project: stock monitoring website with a machine learning model.',
   ];
 
-  static const coursesTitle = 'Courses & languages';
-  static const courses = [
-    Fact('Courses', '[Course names]'),
-    Fact('Languages', '[Spoken languages and levels]'),
+  static const aiTitle = 'AI-assisted development';
+  static const aiHeadline = 'Expert with AI agents like Claude';
+  static const aiAreas = [
+    Fact(
+      'Planning',
+      'Turning requirements into clear, step-by-step implementation plans.',
+    ),
+    Fact(
+      'Implementation',
+      'Directing agents to build, refactor and test, then reviewing the '
+          'result.',
+    ),
+    Fact('Design', 'Exploring and refining architecture and UI designs.'),
   ];
 
   // ── Contact & footer ──────────────────────────────────────────────────────
@@ -474,7 +484,12 @@ class ShehabNabil extends FlutterDeveloper {
   static const emailMe = 'Email me';
   static const downloadCvPdf = 'Download CV (PDF)';
   static const copyright = '© 2026 Shehab Nabil Mokhtar';
-  static const builtWith = 'Built with Flutter';
+  static const builtWith =
+      'Built with Flutter · AI-assisted with Claude · CI/CD with GitHub Actions';
+  static const sourceCode = LinkItem(
+    'Source code ↗',
+    'https://github.com/shehab-nabil/My-Portfolio',
+  );
 
   // ── Nova HR case study ────────────────────────────────────────────────────
   static const back = 'Back to portfolio';
