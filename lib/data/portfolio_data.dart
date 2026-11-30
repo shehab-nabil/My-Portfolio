@@ -60,7 +60,7 @@ abstract final class PortfolioData {
   static const getInTouch = 'Get in touch';
   static const stats = [
     Fact('Experience', '4+ yrs'),
-    Fact('Apps shipped', '[+5]'),
+    Fact('Apps shipped', '[5]'),
     Fact('Android · iOS · Web · Desktop', '4 platforms'),
   ];
 
@@ -287,8 +287,7 @@ class ShehabNabil extends FlutterDeveloper {
           'and head-turn challenges then a smile, with head-angle correction '
           'per platform.',
       result:
-          'Liveness check-in with failed attempts photographed and logged. '
-          '[metric]',
+          'Liveness check-in with failed attempts photographed and logged. ',
     ),
     Story(
       headline: 'offer → pick → go',
@@ -313,7 +312,7 @@ class ShehabNabil extends FlutterDeveloper {
           'authentication, Fawaterak for payments.',
       result:
           'Released on Google Play and as a responsive Flutter Web app. '
-          '[metric]',
+          ' ',
     ),
     Story(
       headline: '1 codebase → 3 platforms',
@@ -323,9 +322,7 @@ class ShehabNabil extends FlutterDeveloper {
       approach:
           'One layered Flutter codebase with Provider, plus a Windows installer '
           'built with Inno Setup.',
-      result:
-          'Live on the App Store and Google Play, with a Windows desktop build. '
-          '[metric]',
+      result: 'Live on the App Store and Google Play, with a Windows desktop build. ',
     ),
     Story(
       headline: '3 apps, 1 system',
@@ -336,8 +333,7 @@ class ShehabNabil extends FlutterDeveloper {
       approach:
           'An Android foreground service and iOS background geolocation '
           'streaming over Socket.IO, with the map pin animated between updates.',
-      result:
-          'Customer, store and driver apps, all live on Google Play. [metric]',
+      result: 'Customer, store and driver apps, all live on Google Play.',
     ),
     Story(
       headline: 'EN ⇄ عربي',
@@ -346,7 +342,7 @@ class ShehabNabil extends FlutterDeveloper {
       approach:
           'Flutter localization with Arabic and English across the three Light '
           '& Fast apps, Arabic as the fallback.',
-      result: 'Each app serves both languages. [metric]',
+      result: 'Each app serves both languages.  ',
     ),
   ];
 
@@ -503,7 +499,6 @@ class ShehabNabil extends FlutterDeveloper {
     Fact('Role', 'Senior Flutter Developer'),
     Fact('Company', 'Dynamic Business Solution'),
     Fact('Platforms', 'Android · iOS · Windows'),
-    Fact('Timeline', '[timeline]'),
   ];
 
   static const problemHeading = SectionHeading(
