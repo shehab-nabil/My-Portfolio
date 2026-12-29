@@ -72,6 +72,7 @@ flutter:
     - assets/images/projects/light_and_fast/
     - assets/images/projects/tawsela/
     - assets/images/projects/qp_express/
+    - assets/images/projects/trust/
     - assets/images/projects/ta2sima/
 
   # To add assets to your application, add an assets section, like this:

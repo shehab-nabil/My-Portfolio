@@ -60,7 +60,7 @@ abstract final class PortfolioData {
   static const getInTouch = 'Get in touch';
   static const stats = [
     Fact('Experience', '4+ yrs'),
-    Fact('Apps shipped', '[5]'),
+    Fact('Apps shipped', '8'),
     Fact('Android · iOS · Web · Desktop', '4 platforms'),
   ];
 
@@ -210,7 +210,7 @@ class ShehabNabil extends FlutterDeveloper {
       name: 'QP Express',
       subtitle: 'Daily operations for delivery couriers',
       assetDir: 'assets/images/projects/qp_express/',
-      badges: ['Delivery & Logistics', 'In testing'],
+      badges: ['Delivery & Logistics', 'iOS'],
       bullets: [
         'Built race-safe settlement previews with debounce, rollback and '
             'version checks.',
@@ -218,7 +218,32 @@ class ShehabNabil extends FlutterDeveloper {
             'per-item error recovery.',
       ],
       tech: ['Riverpod', 'Dio', 'go_router', 'Freezed', 'Flavors'],
-      links: [],
+      links: [
+        LinkItem(
+          'App Store',
+          'https://apps.apple.com/eg/app/qp-express/id1615279653?l=ar',
+        ),
+      ],
+    ),
+    Project(
+      name: 'Trust',
+      subtitle: 'Delivery driver app',
+      assetDir: 'assets/images/projects/trust/',
+      badges: ['Delivery & Logistics', 'Team project', 'Arabic / English'],
+      bullets: [
+        'Built background location tracking that streams over WebSocket, with '
+            'movement updates and a periodic heartbeat.',
+        'Added an Android device-health check that flags muted sound, Do Not '
+            'Disturb and battery optimization.',
+        'Built work-hours tracking and a working-hours history screen.',
+      ],
+      tech: ['BLoC/Cubit', 'Freezed', 'Retrofit', 'WebSocket', 'Flavors'],
+      links: [
+        LinkItem(
+          'Google Play',
+          'https://play.google.com/store/apps/details?id=com.dynamic.trustdriver',
+        ),
+      ],
     ),
     Project(
       name: 'Ta2sima',
@@ -298,9 +323,7 @@ class ShehabNabil extends FlutterDeveloper {
       approach:
           'A Bloc with Freezed states over WebSocket streams, filtered per '
           'trip, with an offer cache and a duplicate-cancel guard.',
-      result:
-          'Offer, selection and cancellation states implemented in Dinamo. '
-          '[release status]',
+      result: 'Offer, selection and cancellation states implemented in Dinamo.',
     ),
     Story(
       headline: 'call → pay',
@@ -508,7 +531,7 @@ class ShehabNabil extends FlutterDeveloper {
   static const problemBody =
       'A workforce app needs to know that the right person checked in, from the '
       'right place. A GPS pin or a selfie alone does not prove that. Nova HR '
-      'combines a live face check with location and a photo record. [more context]';
+      'combines a live face check with location and a photo record.';
 
   static const flowHeading = SectionHeading(
     'Liveness flow',
@@ -576,8 +599,7 @@ class ShehabNabil extends FlutterDeveloper {
   );
   static const outcome = TextBlock(
     'Outcome',
-    'Live on the App Store and Google Play, with a Windows desktop build. '
-        '[downloads] [measured result]',
+    'Live on the App Store and Google Play, with a Windows desktop build.',
   );
 
   static const nextProjectLabel = 'Next project';
